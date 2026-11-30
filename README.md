@@ -48,7 +48,7 @@ For Linux dependencies and build verification, see the
 | Path | Repository | Remote |
 |---|---|---|
 | `device/xiaomi/amethyst` | `Daxandere/android_device_xiaomi_amethyst` | `mine` |
-| `device/xiaomi/amethyst-kernel` | `Daxandere/android_device_xiaomi_amethyst-kernel` | `mine`, branch `lineage-23.2-global307` |
+| `device/xiaomi/amethyst-kernel` | `Daxandere/android_device_xiaomi_amethyst-kernel` | `mine`, branch `lineage-23.2` |
 | `vendor/xiaomi/amethyst` | `Daxandere/proprietary_vendor_xiaomi_amethyst` | `mine`, branch `lineage-23.2` |
 | `hardware/xiaomi` | `amethyst-playground/android_hardware_xiaomi` | `upstream`, tested revision pinned in XML |
 
@@ -81,12 +81,9 @@ server has an SSH key registered on GitHub, switch the `mine` remote:
 
 ## Android 17
 
-Do not mix this manifest with `lineage-24.0`. When the 23.2 tree is stable,
-create a second manifest with:
+Do not mix this manifest with `lineage-24.0`. For LineageOS 24.0 (Android 17),
+clone the `lineage-24.0` branch of this repository:
 
-- `revision="lineage-24.0"` for the device tree,
-- the Android 17 kernel and vendor repositories,
-- the same paths.
-
-Keeping both manifests separate avoids accidentally building a 23.2 device
-tree against a 24.0 source tree.
+```bash
+git clone -b lineage-24.0 https://github.com/Daxandere/local_manifests .repo/local_manifests
+```
