@@ -27,9 +27,6 @@ lunch lineage_amethyst-cp2a-user
 m bacon
 ```
 
-> To build with MiuiCamera instead of Aperture, switch `device/xiaomi/amethyst`
-> to revision `lineage-24.0-miuicamera` in `amethyst.xml`.
-
 ## Repositories synced
 
 | Path | Repository | Branch |
